@@ -1,0 +1,15 @@
+.venv/
+.scratch/
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.ruff_cache/
+.coverage
+.env*
+*.log
+*.jsonl
+*.png
+*.jpg
+*.webp

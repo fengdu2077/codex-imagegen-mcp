@@ -1,0 +1,29 @@
+[build-system]
+requires = ["hatchling>=1.27,<2"]
+build-backend = "hatchling.build"
+
+[project]
+name = "codex-imagegen-mcp"
+version = "1.0.0"
+description = "Local stdio MCP server for asynchronous image jobs with the signed-in Codex CLI"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+dependencies = [
+    "mcp==1.30.0",
+    "Pillow>=12.2,<14",
+    "pywin32>=311; sys_platform == 'win32'",
+]
+
+[project.scripts]
+codex-imagegen-mcp = "codex_imagegen_mcp.__main__:main"
+
+[project.urls]
+Repository = "https://github.com/fengdu2077/codex-imagegen-mcp"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/codex_imagegen_mcp"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
